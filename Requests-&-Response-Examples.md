@@ -1,0 +1,47 @@
+#### `POST` certificate request
+```json
+  {
+    "template": {
+      "id": "someID"
+    },
+    "course": {
+      "name": "course-name",
+      "hours": 4.5,
+      "format": ["live", "webinar", "text"]
+    },
+    "student": {
+      "first_name": "First",
+      "last_name": "Last",
+      "license_summary": "license summary"
+    },
+    "approvals": {
+      "pt": [
+      ],
+      "ot-cota": {},
+      "slp": {}
+    },
+    "completion_date": "2019-04-18"
+  }
+```
+#### Success Response
+
+```json
+  {
+    "status": "201",
+    "id": "5c15efb2-6d58-4619-a4fa-e09264ddb819",
+    "message": "certificate created successfully",
+    "path": "/certificate/view/5c15efb2-6d58-4619-a4fa-e09264ddb819"
+  }
+```
+#### Fail Response
+```json
+  {
+    "status": 400,
+    "type": "templateCompilation",
+    "error": 215, 
+    "message": "there was a problem processing your request",
+    "trace_id": "84ce5c56-400a-45ae-9b9b-e3b6ab7b9132",
+    "timestamp": "2019-09-16T22:14:45.624+0000",
+    "path": "/certificate/create"
+  }
+```
