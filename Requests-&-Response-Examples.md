@@ -1,27 +1,55 @@
 #### `POST` Certificate Request / Queued Message
 ```json
-  {
-    "template": {
-      "id": "73a94f90-d2f2-4a32-8965-29b5acb6456a"
+{
+  "template": {
+    "id": "73a94f90-d2f2-4a32-8965-29b5acb6456a"
+  },
+  "course": {
+    "name": "course-name",
+    "hours": 4.5,
+    "format": ["live", "webinar", "text"]
+  },
+  "student": {
+    "first_name": "First",
+    "last_name": "Last",
+    "license_summary": "license summary"
+  },
+  "approvals": {
+    "pt": [
+      {
+        "state": "TX",
+        "category": "category",
+        "status": "status",
+        "code": "code",
+        "statement": "statement",
+        "hours": 4.5
+      },
+      {
+        "state": "FL",
+        "category": "category",
+        "status": "status",
+        "code": "code",
+        "statement": "statement",
+        "hours": 4
+      }
+    ],
+    "ot-cota": {
+      "code": "code",
+      "status": "status",
+      "statement": "statement",
+      "category": "category",
+      "hours": 3.5
     },
-    "course": {
-      "name": "course-name",
-      "hours": 4.5,
-      "format": ["live", "webinar", "text"]
-    },
-    "student": {
-      "first_name": "First",
-      "last_name": "Last",
-      "license_summary": "license summary"
-    },
-    "approvals": {
-      "pt": [
-      ],
-      "ot-cota": {},
-      "slp": {}
-    },
-    "completion_date": "2019-04-18"
-  }
+    "slp": {
+      "code": "code",
+      "status": "status",
+      "statement": "statement",
+      "category": "category",
+      "hours": 1
+    }
+  },
+  "completion_date": "2019-04-18"
+}
 ```
 #### Success Response
 
