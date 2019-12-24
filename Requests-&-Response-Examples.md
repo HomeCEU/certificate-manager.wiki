@@ -2,7 +2,7 @@
 ```json
   {
     "template": {
-      "id": "someID"
+      "id": "73a94f90-d2f2-4a32-8965-29b5acb6456a"
     },
     "course": {
       "name": "course-name",
