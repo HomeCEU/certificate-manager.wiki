@@ -45,4 +45,4 @@
     "path": "/certificate/create"
   }
 ```
-_Note:_ These responses are only for the API, any requests being made via queue or message service will not receive a response, for obvious reasons. The request message should look the same if it's an API request or a queued message.
+_Note:_ These responses are only for the API endpoints. Any requests being made via queue or message service will not receive a response, for obvious reasons. The `request` message should look the same if it's an API request or a queued message.
