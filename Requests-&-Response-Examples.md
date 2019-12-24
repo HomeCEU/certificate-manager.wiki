@@ -1,4 +1,4 @@
-#### `POST` certificate request
+#### `POST` Certificate Request / Queued Message
 ```json
   {
     "template": {
