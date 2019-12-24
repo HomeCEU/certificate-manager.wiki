@@ -46,6 +46,14 @@
       "statement": "statement",
       "category": "category",
       "hours": 1
+    },
+    "atc": {
+      "code": "code",
+      "status": "status",
+      "statement": "statement",
+      "category": "category",
+      "hours": 1,
+      "category_statement": "Evidence Based Category" 
     }
   },
   "completion_date": "2019-04-18"
