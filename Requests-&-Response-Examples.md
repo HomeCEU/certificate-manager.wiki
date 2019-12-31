@@ -7,7 +7,7 @@
   "course": {
     "name": "course-name",
     "hours": 4.5,
-    "format": ["live", "webinar", "text"]
+    "format": "live/webinar/text"
   },
   "student": {
     "first_name": "First",
