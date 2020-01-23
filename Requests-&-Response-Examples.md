@@ -1,63 +1,65 @@
 #### `POST` Certificate Request / Queued Message
 ```json
 {
-  "template": {
-    "id": "73a94f90-d2f2-4a32-8965-29b5acb6456a"
-  },
-  "course": {
-    "name": "course-name",
-    "hours": 4.5,
-    "format": "live/webinar/text"
-  },
-  "student": {
-    "first_name": "First",
-    "last_name": "Last",
-    "license_summary": "license summary"
-  },
-  "approvals": {
-    "pt": [
-      {
-        "state": "TX",
-        "category": "category",
-        "status": "status",
-        "code": "code",
-        "statement": "statement",
-        "hours": 4.5
-      },
-      {
-        "state": "FL",
-        "category": "category",
-        "status": "status",
-        "code": "code",
-        "statement": "statement",
-        "hours": 4
-      }
-    ],
-    "ot-cota": {
-      "code": "code",
-      "status": "status",
-      "statement": "statement",
-      "category": "category",
-      "hours": 3.5
+    "course": {
+        "name": "course-name",
+        "hours": 4.5,
+        "format": "live/webinar/text",
+        "author": {
+            "summary": "Author 1; Author 2; Author 3"
+        }
     },
-    "slp": {
-      "code": "code",
-      "status": "status",
-      "statement": "statement",
-      "category": "category",
-      "hours": 1
+    "student": {
+        "first_name": "First",
+        "last_name": "Last",
+        "license_summary": "license summary"
     },
-    "atc": {
-      "code": "code",
-      "status": "status",
-      "statement": "statement",
-      "category": "category",
-      "hours": 1,
-      "category_statement": "Evidence Based Category" 
-    }
-  },
-  "completion_date": "2019-04-18"
+    "approvals": {
+        "pt": [
+            {
+                "state": "TX",
+                "category": "category",
+                "status": "status",
+                "code": "code",
+                "statement": "statement",
+                "hours": 4.5
+            },
+            {
+                "state": "FL",
+                "category": "category",
+                "status": "status",
+                "code": "code",
+                "statement": "statement",
+                "hours": 4
+            }
+        ],
+        "ot-cota": {
+            "code": "code",
+            "status": "status",
+            "statement": "statement",
+            "category": "category",
+            "hours": 3.5
+        },
+        "slp": {
+            "code": "code",
+            "status": "status",
+            "statement": "statement",
+            "category": "category",
+            "hours": 1
+        },
+        "atc": {
+            "code": "code",
+            "status": "status",
+            "statement": "statement",
+            "category": "category",
+            "hours": 1,
+            "category_statement": "Evidence Based Category"
+        }
+    },
+    "completion_method": "none/Inservice/On-site Training/Counseling/Remediation",
+    "completion_date": "2019-04-18"
 }
+
 ```
 #### Success Response
 
