@@ -23,8 +23,7 @@
                 "type": "SLP",
                 "number": "SLP-55423"
             }
-        ],
-        "license_summary": "license summary"
+        ]
     },
     "approvals": {
         "pt": [
