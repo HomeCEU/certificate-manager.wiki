@@ -12,6 +12,18 @@
     "student": {
         "first_name": "First",
         "last_name": "Last",
+        "licenses": [
+            {
+                "state": "TX",
+                "type": "PT",
+                "number": "PT-12345"
+            },
+            {
+                "state": "FL",
+                "type": "SLP",
+                "number": "SLP-55423"
+            }
+        ],
         "license_summary": "license summary"
     },
     "approvals": {
